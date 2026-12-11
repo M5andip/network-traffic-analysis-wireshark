@@ -18,8 +18,7 @@ The scan was identified at packet level using TCP flags, Wireshark display filte
 
 | File | Description |
 |------|-------------|
-| [`Network Traffic Analysis Report.pdf`] 
-| Full project report with methodology, screenshots, findings and conclusions |
+| [`Network Traffic Analysis Report.pdf`](./Network%20Traffic%20Analysis%20Report.pdf) | Full project report with methodology, screenshots, findings and conclusions |
 | `lab.pcap` | Evidence capture (2,104 packets, 157 kB) |
 | `README.md` | This file |
 
